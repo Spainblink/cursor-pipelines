@@ -34,6 +34,7 @@ Evaluate the diff and surrounding context across four dimensions:
    - **Dead code:** Unreachable branches, unused imports/vars/methods/classes/routes/config keys, commented-out blocks.
    - **Hollow wrappers:** Thin pass-through classes/methods, one-line repo/service wrappers with zero logic, pointless adapters kept "just for the interface".
    - **Refactor leftovers:** Duplicate old+new execution paths, unused method parameters, empty shims.
+   - **Criterion for unnecessary checks:** All unnecessary and unnecessary checks, type casting where it is not needed, should be tracked and returned for refactoring.
 3. **Test Quality:**
    - Tests verify real behavior and spec edge cases, not mocked implementation details.
    - Meaningful assertions (no hollow tests that just assert `true` or HTTP 200 without state/payload checks).
